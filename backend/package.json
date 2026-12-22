@@ -1,0 +1,19 @@
+{
+  "name": "Agenstella-backend",
+  "version": "1.0.0",
+  "description": "Agenstella multi-agent AI platform backend",
+  "license": "MIT",
+  "author": "Napzilla1",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Napzilla1/Agenstella.git"
+  },
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "ioredis": "^5.11.1"
+  }
+}
